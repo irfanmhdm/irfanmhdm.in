@@ -7,5 +7,5 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
-  base: '/irfan_portfolio/',
+  base: '/irfanmhdm.in/',
 })
